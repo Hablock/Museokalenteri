@@ -109,15 +109,6 @@
   },
   {
     "gallery": "Galleria A2",
-    "title": "Anne-Marie Lemarchand: Värien voimaa / Le pouvoir des couleurs",
-    "start": "2026-11-11",
-    "end": "2026-11-29",
-    "description": "Ranskalais-suomalaisen taidemaalarin näyttely kasveista ja kasvillisuudesta henkilökohtaisen tarinankerronnan välineenä.",
-    "Link": "https://www.galleria-a2.fi/exhibition/anne-marie-lemarchand/",
-    "Image": "https://www.galleria-a2.fi/wp-content/uploads/2025/05/galleria-a2-web.jpg"
-  },
-  {
-    "gallery": "Galleria A2",
     "title": "Piia Rossi: Stratum",
     "start": "2026-12-02",
     "end": "2026-12-20",
@@ -136,30 +127,12 @@
   },
   {
     "gallery": "AKVART Galleria",
-    "title": "Kaleidoskooppi",
-    "start": "2026-11-03",
-    "end": "2026-11-22",
-    "description": "Akvarellin Anarkiaa -ryhmän viides yhteisnäyttely, jossa esillä 13 taiteilijan ennakkoluulottomia akvarelliteoksia.",
-    "Link": "https://akvart.fi/2026/10/15/kaleidoskooppi/",
-    "Image": "https://akvart.fi/wp-content/uploads/2026/10/img-20261013-wa0013.jpg"
-  },
-  {
-    "gallery": "AKVART Galleria",
     "title": "Risto Puutio: Hehku ja hämärä",
     "start": "2026-11-23",
     "end": "2026-12-05",
     "description": "Risto Puution yksityisnäyttely akvarellimaalauksista, joissa havainnoidaan metsän ja puiden luonnonvalon vivahteita.",
     "Link": "https://akvart.fi/2026/11/03/risto-puutio-hehku-ja-hamara/",
     "Image": "https://akvart.fi/wp-content/uploads/2026/11/risto-puutio-5-scaled.jpeg"
-  },
-  {
-    "gallery": "Galerie Anhava",
-    "title": "Eeva-Leena Eklund",
-    "start": "2026-10-29",
-    "end": "2026-11-22",
-    "description": "Eeva-Leena Eklundin näyttely.",
-    "Link": "https://anhava.com/exhibitions/",
-    "Image": "https://anhava.com/wp-content/themes/anhava/img/logo.png"
   },
   {
     "gallery": "Galerie Anhava",
@@ -172,39 +145,12 @@
   },
   {
     "gallery": "Galleria ARS Longa",
-    "title": "ONE LIFE IN ONE SUITCASE",
-    "start": "2026-11-06",
-    "end": "2026-11-22",
-    "description": "Näyttely ARS Longa galleriassa, avajaiset torstaina 5.11.2026.",
-    "Link": "https://www.arslonga.fi/items",
-    "Image": ""
-  },
-  {
-    "gallery": "Galleria ARS Longa",
     "title": "Joulusalonki",
     "start": "2026-11-28",
     "end": "2026-12-31",
     "description": "ARS Longan Joulusalonki kokoaa yhteen valittuja teoksia useilta taiteilijoilta. Avajaiset torstaina 27.11.2026.",
     "Link": "https://www.arslonga.fi/items",
     "Image": ""
-  },
-  {
-    "gallery": "Galleria Arthur",
-    "title": "Viimeinen valssi – hierspiirroksia",
-    "start": "2026-11-03",
-    "end": "2026-11-29",
-    "description": "Ilari Kähösen hierspiirroksia, näyttely koostuu 60 teoksesta, jotka on ripustettu näyttelytilan kahdelle seinälle.",
-    "Link": "https://www.helsingintaiteilijaseura.fi/nayttelytoiminta/viimeinen-valssi-hierspiirroksia",
-    "Image": "https://www.helsingintaiteilijaseura.fi/sites/default/files/styles/wider_liftup/public/exhibition/2026-10/Ilari%20K%C3%A4h%C3%B6nen.jpg?itok=uZn29Qu9"
-  },
-  {
-    "gallery": "Galleria Bronda",
-    "title": "Tiina Kivinen",
-    "start": "2026-11-04",
-    "end": "2026-11-29",
-    "description": "Tiina Kivisen näyttely.",
-    "Link": "http://www.bronda.fi/",
-    "Image": "http://www.bronda.fi/css/2012/img/gallera-bronda-logo.png"
   },
   {
     "gallery": "Galleria Bronda",
@@ -250,24 +196,6 @@
     "description": "Elina Ruohosen maalauksia.",
     "Link": "http://www.bronda.fi/nayttely/331",
     "Image": "http://www.bronda.fi/css/2012/img/gallera-bronda-logo.png"
-  },
-  {
-    "gallery": "Galleria Contempo",
-    "title": "Elossa",
-    "start": "2026-11-06",
-    "end": "2026-11-28",
-    "description": "Essi Peltosen Elossa on matka ihmisyyden eri kerroksiin, tunteisiin ja kokemuksiin, joista elämä rakentuu. Teoksissa herkkyys ja voima, valo ja varjo sekä liike ja pysähtyneisyys kohtaavat toisensa.",
-    "Link": "https://galleriacontempo.fi/exhibition-elossa",
-    "Image": "https://galleriacontempo.fi/img/elossa-card.jpg"
-  },
-  {
-    "gallery": "Galleria Duetto",
-    "title": "Inari Krohn",
-    "start": "2026-10-29",
-    "end": "2026-11-22",
-    "description": "Inari Krohnin näyttely.",
-    "Link": "https://www.galleriaduetto.fi/inari-krohn-2026",
-    "Image": "http://static1.squarespace.com/static/5b72a80ec258b4ec0555c6e2/t/5b72b55a8a922d2ba98b2c90/1534244189565/DUETTO_Logo+copy.png"
   },
   {
     "gallery": "Galleria Duetto",
@@ -340,51 +268,6 @@
     "description": "Galleria Foggan näyttely.",
     "Link": "https://www.fogga.fi/muuttuva-maisemani/",
     "Image": "https://www.fogga.fi/wp-content/uploads/2021/03/Galleria_Fogga.png"
-  },
-  {
-    "gallery": "Galerie Forsblom",
-    "title": "Iria Leino: From Pouring to Paintings-as-Sculpture",
-    "start": "2026-10-23",
-    "end": "2026-11-22",
-    "description": "Iria Leinon näyttely esittelee hänen myöhäistuotantoaan ja siirtymää kaksiulotteisista maalauksista kohti veistoksellisia, kolmiulotteisia teoksia.",
-    "Link": "https://galerieforsblom.com/exhibitions/121-iria-leino-from-pouring-to-paintings-as-sculpture/",
-    "Image": "https://static-assets.artlogic.net/w_1200,h_630,c_fill,f_auto,fl_lossy,q_auto/ws-artlogicwebsite2667/usr/images/exhibitions/main_image_override/121/na-ytto-kuva-2026-10-13-kello-10.40.00.png"
-  },
-  {
-    "gallery": "Galerie Forsblom",
-    "title": "Emma Hartman: Closer",
-    "start": "2026-10-23",
-    "end": "2026-11-22",
-    "description": "Ruotsalaisen Emma Hartmanin öljymaalauksia, joissa pehmeät sisäiset maisemat rakentuvat voimakkaista, läpikuultavista väripinnoista.",
-    "Link": "https://galerieforsblom.com/exhibitions/120-emma-hartman-closer/",
-    "Image": "https://static-assets.artlogic.net/w_1200,h_630,c_fill,f_auto,fl_lossy,q_auto/ws-artlogicwebsite2667/usr/images/exhibitions/main_image_override/120/emma-hartman-closer-i-2026-oil-on-canvas-130-x-130-cm-ehar_004-_photo-kyrre-nepstad-crop.jpeg"
-  },
-  {
-    "gallery": "Galerie Forsblom",
-    "title": "Lassi Kontiainen: Avoin sija",
-    "start": "2026-10-23",
-    "end": "2026-11-22",
-    "description": "Lassi Kontiaisen maalauksia, jotka ammentavat uskonnollisista kuvaperinteistä ja kuvaavat laudoista ja lankuista koostuvia itse rakennettuja rakenteita.",
-    "Link": "https://galerieforsblom.com/exhibitions/119-lassi-kontiainen-avoin-sija/",
-    "Image": "https://static-assets.artlogic.net/w_1200,h_630,c_fill,f_auto,fl_lossy,q_auto/ws-artlogicwebsite2667/usr/images/exhibitions/main_image_override/119/img_1622-kopio.jpg"
-  },
-  {
-    "gallery": "Forum Box",
-    "title": "Linda Roschier, Tommi Pasanen, Hemmo Siponen",
-    "start": "2026-10-30",
-    "end": "2026-11-22",
-    "description": "Linda Roschierin, Tommi Pasasen ja Hemmo Siposen yhteisnäyttely maalauksista ja vesiväritöistä.",
-    "Link": "https://forumbox.fi/exhibition/linda-roschier-tommi-pasanen-hemmo-siponen/",
-    "Image": "https://forumbox.fi/hallinta/wp-content/uploads/2025/05/LRBOX1-1268x1123.jpg"
-  },
-  {
-    "gallery": "Forum Box",
-    "title": "Marja Viitahuhta, Ánnámáret, Ilkka Heinonen, Turkka Inkilä: Eanan",
-    "start": "2026-10-30",
-    "end": "2026-11-22",
-    "description": "Marja Viitahuhdan, Ánnámáretin, Ilkka Heinosen ja Turkka Inkilän videoteos, joka yhdistää saamelaista joikuperinnettä, jouhikkoa ja elektronista musiikkia vanhoista saamelaisrummuista kertoviin kuviin.",
-    "Link": "https://forumbox.fi/exhibition/eanan/",
-    "Image": "https://forumbox.fi/hallinta/wp-content/uploads/2026/06/Eanan-still-010-1268x713.jpg"
   },
   {
     "gallery": "Forum Box",
@@ -514,15 +397,6 @@
   },
   {
     "gallery": "Gallery Halmetoja",
-    "title": "Tuomo Saali: Maailman laidalla",
-    "start": "2026-10-30",
-    "end": "2026-11-22",
-    "description": "Tuomo Saalin maisemamaalauksia, joissa pienikin maisema avautuu kokonaiseksi maailmaksi.",
-    "Link": "https://galleryhalmetoja.com/exhibitions/maailman-laidalla/",
-    "Image": "https://galleryhalmetoja.com/wp-content/uploads/2026/10/hetki-ikuisuutta-oljy-80x65cm-2026.jpg"
-  },
-  {
-    "gallery": "Gallery Halmetoja",
     "title": "Kimmel",
     "start": "2026-11-27",
     "end": "2026-12-20",
@@ -541,15 +415,6 @@
   },
   {
     "gallery": "Helsinki Contemporary",
-    "title": "Kosen Ohtsubo & Tuomas A. Laitinen: Mitate 見立て",
-    "start": "2026-10-30",
-    "end": "2026-11-22",
-    "description": "Kosen Ohtsubon ja Tuomas A. Laitisen yhteisnäyttely Mitate 見立て.",
-    "Link": "https://helsinkicontemporary.com/exhibitions/mitate",
-    "Image": "https://helsinkicontemporary.com/media/pages/exhibitions/mitate/c2b8b668da-1790767127/ohtsubolaitinen-mitate1-3-mb.jpg"
-  },
-  {
-    "gallery": "Helsinki Contemporary",
     "title": "Winter Salon",
     "start": "2026-11-27",
     "end": "2026-12-20",
@@ -559,57 +424,12 @@
   },
   {
     "gallery": "Galleria Heino",
-    "title": "Teemu Saukkonen: Finito",
-    "start": "2026-11-01",
-    "end": "2026-11-22",
-    "description": "Teemu Saukkosen näyttely.",
-    "Link": "https://www.galleriaheino.fi/nayttelyt/tulevat/",
-    "Image": "http://www.galleriaheino.fi/kuvat/galleriaheino-23.svg"
-  },
-  {
-    "gallery": "Galleria Heino",
     "title": "Tamara Piilola: Ikuisuuden pilarit",
     "start": "2026-11-28",
     "end": "2026-12-20",
     "description": "Tamara Piilolan näyttely.",
     "Link": "https://www.galleriaheino.fi/nayttelyt/tulevat/",
     "Image": "http://www.galleriaheino.fi/kuvat/galleriaheino-23.svg"
-  },
-  {
-    "gallery": "Galleria Huuto",
-    "title": "Jussi Pyky: Itsensä kesyttämä",
-    "start": "2026-11-03",
-    "end": "2026-11-29",
-    "description": "Jussi Pykyn näyttely galleria Huudon uudessa tilassa Itämerentalossa.",
-    "Link": "https://www.galleriahuuto.fi/jussi-pyky-2/",
-    "Image": "https://usercontent.one/wp/www.galleriahuuto.fi/wp-content/themes/galleriahuuto2016/assets/images/huuto_logo.png"
-  },
-  {
-    "gallery": "Galleria Huuto",
-    "title": "Heli Vehkaperä: Last Chance",
-    "start": "2026-11-03",
-    "end": "2026-11-29",
-    "description": "Heli Vehkaperän näyttely galleria Huudon uudessa tilassa Itämerentalossa.",
-    "Link": "https://www.galleriahuuto.fi/heli-vehkapera/",
-    "Image": "https://usercontent.one/wp/www.galleriahuuto.fi/wp-content/themes/galleriahuuto2016/assets/images/huuto_logo.png"
-  },
-  {
-    "gallery": "Galleria Huuto",
-    "title": "Piia Kokkarinen: Arvaamatta",
-    "start": "2026-11-03",
-    "end": "2026-11-29",
-    "description": "Piia Kokkarisen näyttely galleria Huudon uudessa tilassa Itämerentalossa.",
-    "Link": "https://www.galleriahuuto.fi/piia-kokkarinen-2/",
-    "Image": "https://usercontent.one/wp/www.galleriahuuto.fi/wp-content/themes/galleriahuuto2016/assets/images/huuto_logo.png"
-  },
-  {
-    "gallery": "Galleria Huuto",
-    "title": "Tuuli Teelahti & Anniina Lehtinen: Ohikiitävä sinfonia",
-    "start": "2026-11-03",
-    "end": "2026-11-29",
-    "description": "Tuuli Teelahden ja Anniina Lehtisen yhteisnäyttely galleria Huudon uudessa tilassa Itämerentalossa.",
-    "Link": "https://www.galleriahuuto.fi/tuuli-teelahti-anniina-lehtinen/",
-    "Image": "https://usercontent.one/wp/www.galleriahuuto.fi/wp-content/themes/galleriahuuto2016/assets/images/huuto_logo.png"
   },
   {
     "gallery": "Galleria Huuto",
@@ -738,15 +558,6 @@
     "Image": "https://mlaygxxmuaqg.i.optimole.com/cb:H4aU.37fec/w:auto/h:auto/q:mauto/f:best/https://kohta.fi/wp-content/uploads/2026/06/Ville_Laurinkoski_Photo_Kofi_Moeller_2026.jpg"
   },
   {
-    "gallery": "Galleria Katariina",
-    "title": "GATHERING",
-    "start": "2026-10-30",
-    "end": "2026-11-22",
-    "description": "Erno Peltosen öljyvärimaalauksia, joissa aiheena ovat hylätyt polkupyörät.",
-    "Link": "https://www.helsingintaiteilijaseura.fi/nayttelytoiminta/gathering",
-    "Image": "https://www.helsingintaiteilijaseura.fi/sites/default/files/styles/wider_liftup/public/exhibition/2026-10/TIEDOTUSgathering1-pieni.jpg?itok=rW71U13t"
-  },
-  {
     "gallery": "Kuva/Tila",
     "title": "Universe of Images (Kuvia kuvista ja kuvien kuvista)",
     "start": "2026-12-04",
@@ -754,15 +565,6 @@
     "description": "Laaja näyttely kuvan ja taiteen suhteesta. Mukana mm. Eeva-Riitta Eerola, Jenni Toikka, Diana Luganski, Marge Monko, Hito Steyerl, Rosemarie Trockel, Päivi Takala ja Jaakko Uljas.",
     "Link": "https://www.uniarts.fi/tapahtumat/universe-of-images/",
     "Image": "https://www.uniarts.fi/app/uploads/2021/09/d4984293-kuvatila_210906-1200x678.jpg"
-  },
-  {
-    "gallery": "Galleria Kuvitus",
-    "title": "Tero Juuti: Insert Coin",
-    "start": "2026-10-23",
-    "end": "2026-11-22",
-    "description": "Pikselitaidetta ja -animaatioita retroestetiikasta ja nostalgiasta, arkisia havaintoja peliaiheisina tapahtumina.",
-    "Link": "https://kuvittajat.fi/galleriakuvitus/tero-juuti/",
-    "Image": "https://kuvittajat.fi/wp-content/uploads/2025/11/InsertCoin-promokuva02-anim.gif"
   },
   {
     "gallery": "Galleria Kuvitus",
@@ -901,15 +703,6 @@
   },
   {
     "gallery": "LOKAL",
-    "title": "Mari Isopahkala: Aika, Time",
-    "start": "2026-10-30",
-    "end": "2026-11-28",
-    "description": "Mari Isopahkalan näyttely Lokalin päägalleriassa.",
-    "Link": "https://lokalhelsinki.com/exhibition-111-mari-isopahkala-aika-time/",
-    "Image": "https://lokalhelsinki.com/wp-content/uploads/2026/10/mariisopahkala_glass_artwork_sculpture_exhibition_installation_lokalhelsinki2026-2.jpg"
-  },
-  {
-    "gallery": "LOKAL",
     "title": "Matti Pikkujämsä & Jenni Rope: Red Things",
     "start": "2026-12-04",
     "end": "2026-12-22",
@@ -937,48 +730,12 @@
   },
   {
     "gallery": "Myymälä2",
-    "title": "Mark Maher: Moon Goddess Villa",
-    "start": "2026-11-19",
-    "end": "2026-11-29",
-    "description": "Mark Maherin Process Wall -näyttely, jossa Chromaluxe-vedoksia Đà Lạtin Moon Goddess Villa -puutarhasta.",
-    "Link": "http://www.myymala2.com/?p=10859",
-    "Image": "http://www.myymala2.com/wp-content/uploads/2026/07/MARK-MAHER-FINAL-740x1047.png"
-  },
-  {
-    "gallery": "Myymälä2",
-    "title": "Anni Vainio: Katoavuus / Ephemerality",
-    "start": "2026-11-06",
-    "end": "2026-11-29",
-    "description": "Anni Vainion ensimmäinen yksityisnäyttely: kierrätysmateriaaleista tehtyjä tekstiiliteoksia kehollisista kokemuksista, kosketuksesta ja katoavuudesta. Kuraattorina Ramiro Camelo.",
-    "Link": "http://www.myymala2.com/?page_id=10537",
-    "Image": "http://www.myymala2.com/wp-content/uploads/2026/01/Na%CC%88ytto%CC%88kuva-2026-10-21-kello-16.04.08.png"
-  },
-  {
-    "gallery": "Myymälä2",
     "title": "Sjors Hoogerdijk: Recalling",
     "start": "2026-12-04",
     "end": "2026-12-20",
     "description": "Sjors Hoogerdijkin interaktiivisia ääni-installaatioita, jotka tutkivat muistia, aisteja ja tiedon tallentamista.",
     "Link": "http://www.myymala2.com/?page_id=10539",
     "Image": "http://www.myymala2.com/wp-content/uploads/2026/01/Recalling-myymala-Poster.jpg"
-  },
-  {
-    "gallery": "Galleria Sculptor",
-    "title": "Ilkka Virtanen: Boneyard",
-    "start": "2026-10-30",
-    "end": "2026-11-22",
-    "description": "Näyttely ihmiskunnan evolutiivisesta muutoksesta ja ympäristön seurauksista.",
-    "Link": "https://sculptors.fi/exhibition/ilkka-virtanen/",
-    "Image": "https://sculptors.fi/wp-content/uploads/2026/06/virtanen-ilkka-tyohuone-sculptor-ii-1080x650.jpg"
-  },
-  {
-    "gallery": "Galleria Sculptor",
-    "title": "Anais-Karenin: Plant-stones, otherwise",
-    "start": "2026-10-30",
-    "end": "2026-11-22",
-    "description": "Näyttely Galleria Sculptorin Studio-tilassa.",
-    "Link": "https://sculptors.fi/exhibition/anais-karenin/",
-    "Image": "https://sculptors.fi/wp-content/uploads/2026/06/anais-karenin-galleria-sculptor-june-2026-1.jpeg"
   },
   {
     "gallery": "Galleria Sculptor",
@@ -1015,24 +772,6 @@
     "description": "Lorenzo Marottin syanotypiatekniikalla tehtyjä nimettömiä, abstrakteja teoksia puuvillakankaalle.",
     "Link": "https://ohogallery.com/lorenzo-marotti/",
     "Image": "https://ohogallery.com/wp-content/uploads/2026/09/lorenzo.jpg"
-  },
-  {
-    "gallery": "Galleria Rankka",
-    "title": "Syksyn Sävel",
-    "start": "2026-10-09",
-    "end": "2026-11-22",
-    "description": "Ryhmänäyttely, taiteilijoina mm. Tero Antero, Vilja Joensuu, Lauri Mäkimurto ja Erkki Nampajärvi.",
-    "Link": "https://galleriarankka.com/exhibition61",
-    "Image": "https://64.media.tumblr.com/6b4b111dfc962a7f3e57e7ba5c3efde2/tumblr_inline_topuutC0y11u7tjq0_500.gif"
-  },
-  {
-    "gallery": "tm•galleria",
-    "title": "Mari Helisevä",
-    "start": "2026-10-29",
-    "end": "2026-11-22",
-    "description": "Temperamaalauksia, jotka muodostavat installaationomaisia kokonaisuuksia galleriatilassa.",
-    "Link": "https://www.painters.fi/galleria/mari-heliseva-miyamoto/",
-    "Image": "https://www.painters.fi/wp-content/uploads/2024/12/as_iftm-1024x803.jpeg"
   },
   {
     "gallery": "tm•galleria",
@@ -1150,15 +889,6 @@
     "description": "Panu Ollikainen, näyttely tm•galleriassa.",
     "Link": "https://www.painters.fi/galleria/panu-ollikainen-2/",
     "Image": "https://www.painters.fi/wp-content/uploads/2015/12/taidemaalariliitto.png"
-  },
-  {
-    "gallery": "Oksasenkatu 11 -galleria",
-    "title": "Lin Da: Huokoinen portti",
-    "start": "2026-11-07",
-    "end": "2026-11-29",
-    "description": "Lin Dan näyttely Huokoinen portti. Näyttelyyn liittyy Ars of Intimacy -ryhmäesitys pe 20.11., pe 27.11. ja la 28.11.",
-    "Link": "https://oksasenkatu11.fi/",
-    "Image": "https://images.squarespace-cdn.com/content/v1/5dcd957bce42fc626350b4c6/0e014e2c-b6b5-4385-b451-368f6790dc49/Huokoinen-portti_vaalea_Lin_Martikainen.jpeg"
   },
   {
     "gallery": "Zetterberg Gallery",
