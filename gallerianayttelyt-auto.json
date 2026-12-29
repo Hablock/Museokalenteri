@@ -546,7 +546,7 @@
     "end": "2027-01-03",
     "description": "Riikka Wesamaan näyttely galleria Huudon uudessa tilassa Itämerentalossa.",
     "Link": "https://www.galleriahuuto.fi/riikka-wesamaa-3/",
-    "Image": "https://usercontent.one/wp/www.galleriahuuto.fi/wp-content/uploads/RiikkaWesamaa.jpg"
+    "Image": "https://www-static.galleriahuuto.fi/wp-content/uploads/RiikkaWesamaa.jpg"
   },
   {
     "gallery": "Galleria Huuto",
@@ -555,7 +555,7 @@
     "end": "2027-01-03",
     "description": "Hele Okkosen näyttely galleria Huudon uudessa tilassa Itämerentalossa.",
     "Link": "https://www.galleriahuuto.fi/hele-okkonen/",
-    "Image": "https://usercontent.one/wp/www.galleriahuuto.fi/wp-content/uploads/Hele-Okkonen2-heijastus-kuva-Ida-Lindgren.jpg"
+    "Image": "https://www-static.galleriahuuto.fi/wp-content/uploads/Hele-Okkonen2-heijastus-kuva-Ida-Lindgren.jpg"
   },
   {
     "gallery": "Galleria Huuto",
@@ -564,7 +564,7 @@
     "end": "2027-01-03",
     "description": "Susanna Aution näyttely galleria Huudon uudessa tilassa Itämerentalossa.",
     "Link": "https://www.galleriahuuto.fi/susanna-autio-3/",
-    "Image": "https://usercontent.one/wp/www.galleriahuuto.fi/wp-content/uploads/SusannaAutio-ennakko.jpg"
+    "Image": "https://www-static.galleriahuuto.fi/wp-content/uploads/SusannaAutio-ennakko.jpg"
   },
   {
     "gallery": "Galleria Huuto",
@@ -573,43 +573,43 @@
     "end": "2027-01-03",
     "description": "Antti Tolvin näyttely galleria Huudon uudessa tilassa Itämerentalossa.",
     "Link": "https://www.galleriahuuto.fi/antti-tolvi-2/",
-    "Image": "https://usercontent.one/wp/www.galleriahuuto.fi/wp-content/uploads/3-Orkesteri-by-Antti-Tolvi-1.jpg"
+    "Image": "https://www-static.galleriahuuto.fi/wp-content/uploads/3-Orkesteri-by-Antti-Tolvi-1.jpg"
   },
   {
     "gallery": "Galleria Huuto",
-    "title": "Noora Isoeskeli",
-    "start": "2027-01-07",
+    "title": "Noora Isoeskeli: Playground – Play Ground",
+    "start": "2027-01-08",
     "end": "2027-01-31",
     "description": "Noora Isoeskelin näyttely galleria Huudon uudessa tilassa Itämerentalossa.",
-    "Link": "https://www.galleriahuuto.fi/syksyn-2026-nayttelyt/",
-    "Image": "https://usercontent.one/wp/www.galleriahuuto.fi/wp-content/themes/galleriahuuto2016/assets/images/huuto_logo.png"
+    "Link": "https://www.galleriahuuto.fi/noora-isoeskeli/",
+    "Image": "https://www-static.galleriahuuto.fi/wp-content/uploads/Noora-Isoeskeli_In-Homage-to-Domino-Sparrow.jpg"
   },
   {
     "gallery": "Galleria Huuto",
-    "title": "Eeva Honkanen",
-    "start": "2027-01-07",
+    "title": "Eeva Honkanen: Strangers",
+    "start": "2027-01-08",
     "end": "2027-01-31",
     "description": "Eeva Honkasen näyttely galleria Huudon uudessa tilassa Itämerentalossa.",
-    "Link": "https://www.galleriahuuto.fi/syksyn-2026-nayttelyt/",
-    "Image": "https://usercontent.one/wp/www.galleriahuuto.fi/wp-content/themes/galleriahuuto2016/assets/images/huuto_logo.png"
+    "Link": "https://www.galleriahuuto.fi/eeva-honkanen-2/",
+    "Image": "https://www-static.galleriahuuto.fi/wp-content/uploads/EevaHonkanen-strangers-osa.jpg"
   },
   {
     "gallery": "Galleria Huuto",
-    "title": "Bergvik-Forsander & Mona Marzouk",
-    "start": "2027-01-07",
+    "title": "Annika Bergvik-Forsander & Mona Marzouk: Unruly Becoming",
+    "start": "2027-01-08",
     "end": "2027-01-31",
     "description": "Bergvik-Forsanderin ja Mona Marzoukin yhteisnäyttely galleria Huudon uudessa tilassa Itämerentalossa.",
-    "Link": "https://www.galleriahuuto.fi/syksyn-2026-nayttelyt/",
-    "Image": "https://usercontent.one/wp/www.galleriahuuto.fi/wp-content/themes/galleriahuuto2016/assets/images/huuto_logo.png"
+    "Link": "https://www.galleriahuuto.fi/annika-bergvik-forsander-mona-marzouk/",
+    "Image": "https://www-static.galleriahuuto.fi/wp-content/uploads/Annika-Mona.jpg"
   },
   {
     "gallery": "Galleria Huuto",
-    "title": "Azar Saiyar & Juuso Paaso",
-    "start": "2027-01-07",
+    "title": "Juuso Paaso & Azar Saiyar: Auringonpimennys",
+    "start": "2027-01-08",
     "end": "2027-01-31",
     "description": "Azar Saiyarin ja Juuso Paason yhteisnäyttely galleria Huudon uudessa tilassa Itämerentalossa.",
-    "Link": "https://www.galleriahuuto.fi/syksyn-2026-nayttelyt/",
-    "Image": "https://usercontent.one/wp/www.galleriahuuto.fi/wp-content/themes/galleriahuuto2016/assets/images/huuto_logo.png"
+    "Link": "https://www.galleriahuuto.fi/azar-saiyar-juuso-paaso/",
+    "Image": "https://www-static.galleriahuuto.fi/wp-content/uploads/Auringonpimennys_LaurijaPallo.jpg"
   },
   {
     "gallery": "Galleria Huuto",
@@ -618,7 +618,7 @@
     "end": "2027-02-21",
     "description": "Galleria Huudon jäsentaiteilijoiden yhteisnäyttely uuden tilan remontin kunniaksi.",
     "Link": "https://www.galleriahuuto.fi/syksyn-2026-nayttelyt/",
-    "Image": "https://usercontent.one/wp/www.galleriahuuto.fi/wp-content/themes/galleriahuuto2016/assets/images/huuto_logo.png"
+    "Image": "https://www-static.galleriahuuto.fi/wp-content/themes/galleriahuuto2016/assets/images/huuto_logo.png"
   },
   {
     "gallery": "Galleria Katariina",
@@ -844,6 +844,15 @@
     "description": "Petra Kallion ja Taru Salosen yhteisnäyttely Spero – Toivon.",
     "Link": "https://www.helsingintaiteilijaseura.fi/nayttelytoiminta/",
     "Image": "https://www.helsingintaiteilijaseura.fi/sites/default/files/styles/wider_liftup/public/exhibition/2026-12/4.%20julistekuva%2C%20Kallio-Salonen%2C%202026-pieni.jpg?itok=QJd9dsqx"
+  },
+  {
+    "gallery": "Galleria Rankka",
+    "title": "Kieroutuneen silmän tarina",
+    "start": "2026-12-19",
+    "end": "2027-01-31",
+    "description": "Ryhmänäyttely, jossa on viittauksia Georges Bataillen pienoisromaaniin Silmän tarina. Taiteilijoina mm. Jan Banhard, Mari Hokkanen, Josef Ka ja Hanna Tammi.",
+    "Link": "https://galleriarankka.com/exhibition62",
+    "Image": "https://64.media.tumblr.com/f24da5dcec72ba4d516517dabdc7a4c2/tumblr_inline_tq3s0zmTaG1u7tjq0_500.jpg"
   },
   {
     "gallery": "tm•galleria",
@@ -1156,8 +1165,8 @@
     "title": "Erwin Laiho: Protect Me from What I Want",
     "start": "2026-11-27",
     "end": "2027-01-03",
-    "description": "Erwin Laihon näyttely Protect Me from What I Want.",
-    "Link": "https://zetterberggallery.com/category/exhibitions/current/",
-    "Image": ""
+    "description": "Erwin Laihon näyttely Zetterberg Galleriassa. Näyttelyyn liittyy Niilo Rantalan ja taiteilijan välinen keskustelu esipuheena.",
+    "Link": "https://zetterberggallery.com/autumn-2026/",
+    "Image": "https://zetterberggallery.com/wp2020/wp-content/uploads/2026/10/Nayttokuva-2026-11-03-kello-17.19.17-e1793719254954.png"
   }
 ]

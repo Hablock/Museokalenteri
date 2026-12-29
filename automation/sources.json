@@ -47,7 +47,7 @@
       "extra_urls": [
         "https://www.galleriahuuto.fi/"
       ],
-      "logo": "https://usercontent.one/wp/www.galleriahuuto.fi/wp-content/themes/galleriahuuto2016/assets/images/huuto_logo.png",
+      "logo": "https://www-static.galleriahuuto.fi/wp-content/themes/galleriahuuto2016/assets/images/huuto_logo.png",
       "note": "Kausikohtainen listaus (esim. /syksyn-2026-nayttelyt/). Jos se on 404 tai vanha, etsi etusivun linkeistä uusi kausisivu ja kirjaa se needs_user-listaan. Sivu /nayttelyt/ on vuoden 2013 arkisto. Taiteilijan nimellä muodostettu url voi osoittaa saman taiteilijan vanhaan näyttelyyn: tarkista vuosi. Sivusto (one.com-palvelin) ei vastannut GitHubin palvelimilta 2026-10-05: jos haku epäonnistuu taas, kirjaa needs_user-listaan ja jätä rivit ennalleen."
     },
     "Galleria Sculptor": {
@@ -84,7 +84,7 @@
     "Galleria Rankka": {
       "manual_check": {
         "url": "https://galleriarankka.com/exhibition{n}",
-        "last_known": 61,
+        "last_known": 62,
         "reason": "Tumblr-sivuston selaintarkistus estää automaattiset haut (2026-10-15 alkaen). Näyttelysivut on numeroitu juoksevasti: avaa seuraava numero selaimella. Jos sivu on julki, lisää näyttely ja kasvata last_known-arvoa."
       },
       "note": "Sivulla on ollut vuosilukuvirhe (2027 vs 2026). Historia on aikajärjestyksessä: käytä järjestystä vuoden päättelyyn ja kirjaa uncertain-listaan."
