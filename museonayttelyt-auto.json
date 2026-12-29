@@ -36,6 +36,33 @@
     "Image": "https://amosrex.fi/wp-content/uploads/2025/04/amosrex.png"
   },
   {
+    "museum": "Amos Rex",
+    "title": "Laure Prouvost: Tunsimme tähden sammuvan",
+    "start": "2027-04-21",
+    "end": "2027-09-05",
+    "description": "Laure Prouvostin moniaistinen installaatio täyttää Amos Rexin suurimman näyttelytilan keväällä 2027 ja kutsuu kuvittelemaan, miltä todellisuus voisi tuntua, jos kaikki olisi yhteydessä toisiinsa.",
+    "Link": "https://amosrex.fi/tulevat-nayttelyt/",
+    "Image": "https://amosrex.fi/wp-content/uploads/2026/11/5_Laure-Prouvost-WE-FELT-A-STAR-DYING-2025.-Installation-view-at-Kraftwerk-Berlin.-Commissioned-by-LAS-Art-Foundation-and-co-commissioned-by-OGR-Torino.-©-2025-Laure-Prouvost.-Photo_-Andrea-Rossetti-.jpg"
+  },
+  {
+    "museum": "Amos Rex",
+    "title": "Natasha Tontey: Machomystinen romahdus",
+    "start": "2027-04-21",
+    "end": "2027-09-05",
+    "description": "Natasha Tonteyn elokuvat yhdistävät camp-estetiikkaa kokeellisiin teknologioihin ja rakentavat spekulatiivisia maailmoja alkuperäiskansojen, naisten ja queer-yhteisöjen näkökulmista.",
+    "Link": "https://amosrex.fi/tulevat-nayttelyt/",
+    "Image": "https://amosrex.fi/wp-content/uploads/2026/11/17_Natasha-Tontey-The-Phantom-Combatants-and-the-Metabolism-of-Disobedient-Organs-2026.-Video-still-detail.-Commissioned-by-LAS-Art-Foundation-and-Amos-Rex.-©-2026-Natasha-Tontey.-Courtesy-the-artist.jpg"
+  },
+  {
+    "museum": "Amos Rex",
+    "title": "Tai Shani: Uni vai unelma",
+    "start": "2027-06-04",
+    "end": "2027-10-24",
+    "description": "Turner-palkitun Tai Shanin suurikokoinen installaatio tuodaan Lasipalatsin aukiolle kesällä 2027. Teos koostuu veistoksesta ja verkossa toimivasta radiolähetyksestä, joka kutsuu unelmoimaan uusista tavoista elää yhdessä.",
+    "Link": "https://amosrex.fi/tulevat-nayttelyt/",
+    "Image": "https://amosrex.fi/wp-content/uploads/2026/11/Tai-Shani-The-Spell-Or-The-Dream-2025.-Somerset-House-Courtyard-London.-Photo_-Tim-Bowditch.-Courtesy-of-the-artist-and-Somerset-House-Studios.jpg"
+  },
+  {
     "museum": "Ateneum",
     "title": "Modernit klassikot: Elga Sesemann",
     "start": "2026-08-18",
@@ -63,6 +90,24 @@
     "Image": "https://ateneum.fi/wp-content/uploads/sites/3/2026/03/Nimeton-malli-17.png"
   },
   {
+    "museum": "Ateneum",
+    "title": "Modernit klassikot: Alvar Cawén",
+    "start": "2027-08-31",
+    "end": "2028-04-23",
+    "description": "Modernit klassikot -näyttelysarja esittää Kansallisgallerian kokoelmien taiteilijoita 1900-luvulta. Sarjan toisena taiteilijana esitellään Alvar Cawén.",
+    "Link": "https://ateneum.fi/nayttelyt/modernit-klassikot-alvar-cawen/",
+    "Image": "https://ateneum.fi/wp-content/uploads/sites/3/2026/11/Alvar_Cawen_Lukeva_tytto_Jenni_Nurminen-scaled.jpg"
+  },
+  {
+    "museum": "Ateneum",
+    "title": "Finlandia? - Taiteella rakennettu Suomi",
+    "start": "2027-10-29",
+    "end": "2028-04-16",
+    "description": "Näyttely tarkastelee suomalaisen taiteen historiaa osana laajempaa sivistyksen, oppimisen sekä yhteiskunnallisen kehityksen ja muutoksen tarinaa. Kansallisgallerian kokoelmasta koottu näyttely ulottuu Pariisin maailmannäyttelystä 1900 Ateneumin vuoden 1961 ARS-näyttelyyn.",
+    "Link": "https://ateneum.fi/nayttelyt/taiteella-rakennettu-suomi/",
+    "Image": "https://ateneum.fi/wp-content/uploads/sites/3/2026/11/Edwin_Lyden_Ukonilma_Kansallisgalleria_Aleks_Talve-scaled.jpg"
+  },
+  {
     "museum": "Didrichsenin taidemuseo",
     "title": "Elin Danielson-Gambogi",
     "start": "2026-09-12",
@@ -70,6 +115,15 @@
     "description": "Näyttely Elin Danielson-Gambogin rohkeasta ja monikerroksisesta maailmasta.",
     "Link": "https://www.didrichsenmuseum.fi/edg",
     "Image": "https://static.wixstatic.com/media/f109db_7ae9da29273b431c954446a763e1ab39~mv2.jpg/v1/fill/w_900,h_716,al_c/f109db_7ae9da29273b431c954446a763e1ab39~mv2.jpg"
+  },
+  {
+    "museum": "Didrichsenin taidemuseo",
+    "title": "Pentti Lumikangas 100 vuotta",
+    "start": "2026-09-12",
+    "end": "2027-01-31",
+    "description": "Pentti Lumikankaan syntymästä tuli sata vuotta. Didrichsenin taidemuseon pieni näyttely muistaa taiteilijaa esittelemällä valikoiman Marie-Louise ja Gunnar Didrichsenin hankkimia Lumikankaan teoksia.",
+    "Link": "https://www.didrichsenmuseum.fi/näyttelyt",
+    "Image": "https://static.wixstatic.com/media/f109db_3e63759f9d5247a4b4f58cee41c15b90~mv2.jpg/v1/fill/w_147,h_118,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/Lumikangas%20n%C3%A4yttelyt.jpg"
   },
   {
     "museum": "Didrichsenin taidemuseo",
@@ -126,13 +180,40 @@
     "Image": "https://emmamuseum.fi/wp-content/uploads/2025/11/web_gt25_thesleff-mavi_0034-scaled.jpg"
   },
   {
+    "museum": "EMMA",
+    "title": "SUPERFLEX: Superconversation",
+    "start": "2027-03-19",
+    "end": "2027-08-29",
+    "description": "EMMAn historian suurimmassa näyttelyssä nähdään tanskalaisen SUPERFLEX-taiteilijaryhmän keskeisiä teoksia yli kolmen vuosikymmenen ajalta.",
+    "Link": "https://emmamuseum.fi/nayttely/superflex-superconversation/",
+    "Image": "https://emmamuseum.fi/wp-content/uploads/2026/12/sq_superflex-320x320.jpg"
+  },
+  {
+    "museum": "EMMA",
+    "title": "InCollection: Nalini Malani",
+    "start": "2027-10-08",
+    "end": "2028-01-30",
+    "description": "Nalini Malanin animaatiota, projisointeja, ääntä ja tekstiä yhdistävä tilausteos ottaa haltuunsa EMMAn näyttelytilan.",
+    "Link": "https://emmamuseum.fi/nayttely/incollection-nalini-malani/",
+    "Image": "https://emmamuseum.fi/wp-content/uploads/2026/12/sq_malani_in-the-shadow-of-the-future_1-320x320.jpg"
+  },
+  {
+    "museum": "EMMA",
+    "title": "Vanguardistas - 100 vuotta latinalaisamerikkalaisia naistaiteilijoita",
+    "start": "2027-10-08",
+    "end": "2028-01-30",
+    "description": "Vanguardistas tuo ensimmäistä kertaa Euroopassa yhteen keskeisiä teoksia yli 70 latinalaisamerikkalaiselta naistaiteilijalta.",
+    "Link": "https://emmamuseum.fi/nayttely/vanguardistas-100-vuotta-latinalaisamerikkalaisia-naistaiteilijoita/",
+    "Image": "https://emmamuseum.fi/wp-content/uploads/2026/12/sq_vanguardistas_2-320x320.jpg"
+  },
+  {
     "museum": "Hakasalmen huvila",
     "title": "PUNK! 50 vuotta säpinää Helsingin kaduilla",
     "start": "2026-10-23",
     "end": "2027-08-29",
     "description": "Punkin 50-vuotista taivalta Helsingissä juhlistava näyttely. Punkmuseo valtaa Hakasalmen huvilan: hikiset keikat, repaleiset julisteet ja äänivalli, joka ei suostu hiljenemään. Näyttely kattaa punkin historian marginaalista tähän päivään.",
-    "Link": "https://hakasalmenhuvila.fi/nayttelyt/punk/",
-    "Image": "https://www.helsinginkaupunginmuseo.fi/app/uploads/sites/2/2026/03/artikkelikuva_825x513px_Punk_nahkarotsi_HH_syksy26.jpeg"
+    "Link": "https://www.helsinginkaupunginmuseo.fi/nayttely/punk/",
+    "Image": "https://www.helsinginkaupunginmuseo.fi/wp-content/uploads/2026/08/Punk-museo-Niittitakki-Inkinen-1986-Hakasalmen-huvila.jpg"
   },
   {
     "museum": "HAM Helsingin taidemuseo",
@@ -196,6 +277,60 @@
     "description": "MSL-taiteilijaduon jäsenet Antti Jussila ja Jade Kallio rakentavat Uuden taiteen tilaan oman maailmansa näyttelyn aikana. Varastoa muistuttavassa tilassa on valokuvia, asuja, esineitä ja vähitellen valmistuva seinämaalaus.",
     "Link": "https://www.hamhelsinki.fi/exhibitions/msl-ryoppy-uu-halu/",
     "Image": "https://www.hamhelsinki.fi/wp-content/uploads/2026/11/msl-portrait-2025-scaled.jpg"
+  },
+  {
+    "museum": "HAM Helsingin taidemuseo",
+    "title": "Rakkaudella, Tove",
+    "start": "2027-02-19",
+    "end": "2028-01-09",
+    "description": "HAMin Tove Jansson -gallerian toinen näyttely johdattaa pohtimaan rakkauden luovaa ja vapauttavaa voimaa. Rakkaus merkitsi Janssonille paitsi läheisiä ihmissuhteita myös intohimoa taiteeseen, ystävyyttä ja yhteisöllisyyttä.",
+    "Link": "https://www.hamhelsinki.fi/exhibitions/rakkaudella-tove/",
+    "Image": "https://www.hamhelsinki.fi/wp-content/uploads/2026/11/TJG_1080x1350px-1.jpg"
+  },
+  {
+    "museum": "HAM Helsingin taidemuseo",
+    "title": "Metsän mieli",
+    "start": "2027-03-19",
+    "end": "2028-01-09",
+    "description": "Metsä ei merkitse meille kaikille samaa. Näyttely kertoo taiteen kautta suomalaisten monenlaisista suhteista metsään, HAMin kokoelmateosten ja lainateosten kautta.",
+    "Link": "https://www.hamhelsinki.fi/exhibitions/metsan-mieli/",
+    "Image": "https://www.hamhelsinki.fi/wp-content/uploads/2026/11/2025_17_multi-1.jpg"
+  },
+  {
+    "museum": "HAM Helsingin taidemuseo",
+    "title": "Edith Hammar",
+    "start": "2027-05-21",
+    "end": "2027-08-22",
+    "description": "Uuden taiteen tilan toisen kauden näyttely, jossa Edith Hammarin teosten kautta lähestytään aistillisuutta ja kehollisuutta rakkauden, intohimon ja queerin halun näkökulmasta.",
+    "Link": "https://www.hamhelsinki.fi/exhibitions/edith-hammar/",
+    "Image": "https://www.hamhelsinki.fi/wp-content/uploads/2026/11/Hammar_1080x1350px3.jpg"
+  },
+  {
+    "museum": "HAM Helsingin taidemuseo",
+    "title": "Marcus Bergman",
+    "start": "2027-09-10",
+    "end": "2027-12-05",
+    "description": "Uuden taiteen tilan toisen kauden näyttely, jossa Marcus Bergmanin teosten kautta lähestytään aistillisuutta ja kehollisuutta rakkauden, intohimon ja queerin halun näkökulmasta.",
+    "Link": "https://www.hamhelsinki.fi/exhibitions/marcus-bergman/",
+    "Image": "https://www.hamhelsinki.fi/wp-content/uploads/2026/11/Bergman_sininen_1080x1350px4.jpg"
+  },
+  {
+    "museum": "HAM Helsingin taidemuseo",
+    "title": "Ihon alle",
+    "start": "2027-10-15",
+    "end": "2028-03-12",
+    "description": "Ihon alle kysyy, mitä taide saa meissä tuntumaan ja miten se voi auttaa ymmärtämään itseämme ja toisiamme. Näyttely yhdistää HAMin kokoelmaa, lainoja ja uusia komissioteoksia.",
+    "Link": "https://www.hamhelsinki.fi/exhibitions/ihon-alle/",
+    "Image": "https://www.hamhelsinki.fi/wp-content/uploads/2026/11/1999_198-1.jpg"
+  },
+  {
+    "museum": "HAM Helsingin taidemuseo",
+    "title": "Aleksandra Kasuba",
+    "start": "2027-11-19",
+    "end": "2028-03-26",
+    "description": "Liettualais-amerikkalainen Aleksandra Kasuba halusi vapauttaa arkkitehtuurin suorista kulmista ja loi pehmeitä, virtaavia tiloja, joissa väri, valo, tuoksu ja arkkitehtuuri ympäröivät kokijan. Näyttely kokoaa yhteen seitsemän vuosikymmentä taiteilijan tuotantoa.",
+    "Link": "https://www.hamhelsinki.fi/exhibitions/aleksandra-kasuba/",
+    "Image": "https://www.hamhelsinki.fi/wp-content/uploads/2026/11/Aleksandra-Kasuba_1440x1800-800x1000.png"
   },
   {
     "museum": "Kiasma",
@@ -297,6 +432,24 @@
     "Image": "https://sinebrychoffintaidemuseo.fi/wp-content/uploads/sites/4/2026/09/Maailman-napa_Nettisivukuva.jpg"
   },
   {
+    "museum": "Sinebrychoffin taidemuseo",
+    "title": "Pääasia – Hiukset",
+    "start": "2027-10-07",
+    "end": "2028-08-13",
+    "description": "Näyttely tarkastelee hiuksia ja kampauksia henkilökohtaisena ja julkisena asiana muotokuvien kautta 1400-luvulta nykypäivään, pääosin Kansallisgallerian kokoelmasta.",
+    "Link": "https://sinebrychoffintaidemuseo.fi/nayttelyt/paaasia-hiukset/",
+    "Image": "https://sinebrychoffintaidemuseo.fi/wp-content/uploads/sites/4/2026/12/KG2020DK2251-782x1024.jpg"
+  },
+  {
+    "museum": "Sinebrychoffin taidemuseo",
+    "title": "Koti ja valta – Nainen 1600-luvun Hollannissa",
+    "start": "2027-10-07",
+    "end": "2028-05-07",
+    "description": "Näyttely tarkastelee 1600-luvun Hollannin naisten arkea ja taloudellista valtaa kodin piirissä ruotsalaisen Hallwylin museon kokoelman teosten kautta.",
+    "Link": "https://sinebrychoffintaidemuseo.fi/nayttelyt/koti-ja-valta-nainen-1600-luvun-hollannissa/",
+    "Image": "https://sinebrychoffintaidemuseo.fi/wp-content/uploads/sites/4/2026/12/XXXII-B-55-_HWY_260915_0003_4000px-778x1024.jpg"
+  },
+  {
     "museum": "Suomen valokuvataiteen museo",
     "title": "Kuvan houkutus",
     "start": "2026-10-09",
@@ -307,12 +460,48 @@
   },
   {
     "museum": "Suomen valokuvataiteen museo",
-    "title": "Tatenda Chidora: Jos covid olisi väri",
+    "title": "Tatenda Chidora: Jos korona olisi väri",
     "start": "2026-12-04",
     "end": "2027-01-31",
     "description": "Tatenda Chidoran näyttelyssä pandemiaa tarkastellaan pelon sijasta uusiutumisen kautta, kun kasvosuojukset ja latex-käsineet muuntuvat kirkasvärisiksi muoti-ikoneiksi.",
-    "Link": "https://www.valokuvataiteenmuseo.fi/fi/nayttelyt/jos-covid-olisi-vari",
+    "Link": "https://www.valokuvataiteenmuseo.fi/fi/nayttelyt/jos-korona-olisi-vari",
     "Image": "https://www.valokuvataiteenmuseo.fi/sites/default/files/styles/cols_2_crop/public/exhibitions/2026-11/Tatenda%20Chidora_Mask%20Conversation%20III%20nosto.jpg?itok=L6i_SDpY"
+  },
+  {
+    "museum": "Suomen valokuvataiteen museo",
+    "title": "Nayra Aly: Kuulumisen kaipuu",
+    "start": "2027-02-05",
+    "end": "2027-03-21",
+    "description": "Nayra Alyn henkilökohtainen muistelmateos kuvaa tarinankerronnan, valokuvauksen ja muotoilun keinoin matkaa halki mantereiden, sukupolvien ja identiteettien kodin löytämiseksi.",
+    "Link": "https://www.valokuvataiteenmuseo.fi/fi/nayttelyt/kuulumisen-kaipuu",
+    "Image": "https://www.valokuvataiteenmuseo.fi/sites/default/files/styles/cols_2_crop/public/exhibitions/2026-12/DSC01583-Edit.jpg?itok=qvbXRigY"
+  },
+  {
+    "museum": "Suomen valokuvataiteen museo",
+    "title": "Valokuvan maisterit 2027",
+    "start": "2027-03-19",
+    "end": "2027-05-16",
+    "description": "Valokuvan maisterit 2027 esittelee Aalto-yliopiston valokuvataiteen pääaineen valmistuvien opiskelijoiden näyttelyn nykyvalokuvasta.",
+    "Link": "https://www.valokuvataiteenmuseo.fi/fi/nayttelyt/valokuvan-maisterit-2027",
+    "Image": ""
+  },
+  {
+    "museum": "Suomen valokuvataiteen museo",
+    "title": "Valoherkkää* – uutta valokuvataidetta kokoelmassa 2016–2026",
+    "start": "2027-06-04",
+    "end": "2027-09-05",
+    "description": "Näyttely esittelee noin 30 nuoren taiteilijan valokuvataidetta, jota museon kokoelmiin on hankittu viimeisen kymmenen vuoden aikana.",
+    "Link": "https://www.valokuvataiteenmuseo.fi/fi/nayttelyt/valoherkkaa-uutta-valokuvataidetta-kokoelmassa-2016-2026",
+    "Image": "https://www.valokuvataiteenmuseo.fi/sites/default/files/styles/cols_2_crop/public/exhibitions/2026-12/d2025_26_5.jpg?itok=b0lfjnks"
+  },
+  {
+    "museum": "Suomen valokuvataiteen museo",
+    "title": "Tender Layers",
+    "start": "2027-09-17",
+    "end": "2028-01-16",
+    "description": "Ryhmänäyttely tarkastelee perhesuhteita, muistoja ja perittyjä taakkoja valokuvakollaasin keinoin.",
+    "Link": "https://www.valokuvataiteenmuseo.fi/fi/nayttelyt/tender-layers",
+    "Image": "https://www.valokuvataiteenmuseo.fi/sites/default/files/styles/cols_2_crop/public/exhibitions/2026-12/4be8e775-ad03-4dcf-b418-185610908e0e%20web%20crop.jpg?itok=qZAjPzZB"
   },
   {
     "museum": "Helsingin Taidehalli",
