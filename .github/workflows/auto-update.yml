@@ -106,8 +106,12 @@ jobs:
           for n in $(gh issue list --label automaattiraportti --state open --json number --jq '.[].number'); do
             gh issue close "$n" --reason completed
           done
+          title="Kalenterin automaattipäivitys $(date -u +%F)"
+          if [ -f automation/cache/claude_failed.txt ]; then
+            title="Kalenterin automaattipäivitys epäonnistui $(date -u +%F)"
+          fi
           gh issue create \
-            --title "Kalenterin automaattipäivitys $(date -u +%F)" \
+            --title "$title" \
             --body-file automation/cache/issue_body.md \
             --label automaattiraportti \
             --assignee "${{ github.repository_owner }}"
@@ -119,3 +123,11 @@ jobs:
             --title "Kalenterin automaattipäivitys epäonnistui $(date -u +%F)" \
             --body "Ajo epäonnistui, eikä muutoksia julkaistu. Loki: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" \
             --assignee "${{ github.repository_owner }}"
+
+      # Viimeisenä, jotta raportti ehtii issueksi eikä yllä oleva vaihe tee siitä toista issueta.
+      - name: Merkitse ajo epäonnistuneeksi, jos Claude ei käsitellyt mitään
+        run: |
+          if [ -f automation/cache/claude_failed.txt ]; then
+            echo "::error::$(cat automation/cache/claude_failed.txt)"
+            exit 1
+          fi

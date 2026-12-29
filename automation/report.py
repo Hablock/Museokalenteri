@@ -50,9 +50,30 @@ def load_usage():
             + (u.get("cache_creation_input_tokens") or 0),
             "tokens_out": u.get("output_tokens") or 0,
             "cost": data.get("total_cost_usd"),
-            "error": data.get("subtype") if data.get("is_error") else "",
+            "error": batch_error(data),
         })
     return usage
+
+
+def batch_error(data):
+    """Erän virheteksti. Kirjautumisvirheessä subtype on "success", joten varsinainen syy luetaan result-kentästä."""
+    if not data.get("is_error"):
+        return ""
+    result = " ".join(str(data.get("result") or "").split())
+    return result[:300] or data.get("subtype") or "tuntematon virhe"
+
+
+def claude_failure(worklist, usage):
+    """Palauta (koko ajo epäonnistui, raportin alkuun tuleva ilmoitus)."""
+    failed = [u for u in usage if u.get("error")]
+    if not worklist or (usage and not failed):
+        return False, ""
+    if not usage:
+        return True, "Claude-vaihetta ei ajettu, joten yhtään lähdettä ei käsitelty. Tarkista CLAUDE_CODE_OAUTH_TOKEN ja ajon loki."
+    causes = "; ".join(dict.fromkeys(u["error"] for u in failed))
+    if len(failed) == len(usage):
+        return True, f"Kaikki Claude-erät ({len(usage)}) päättyivät virheeseen. Syy: {causes}"
+    return False, f"{len(failed)}/{len(usage)} Claude-erää päättyi virheeseen. Syy: {causes}"
 
 
 def mark_processed(worklist, changes, today):
@@ -108,6 +129,7 @@ def main():
     changes = load_changes()
     usage = load_usage()
     unprocessed = mark_processed(worklist, changes, today)
+    run_failed, failure_text = claude_failure(worklist, usage)
     status = load(STATUS_FILE, {}) or {}
 
     for k in KINDS:
@@ -136,7 +158,10 @@ def main():
                          "reason": f"Haku epäonnistunut {st['consecutive_failures']} ajoa peräkkäin "
                                    f"(viimeisin tila {code}). {cause}"})
 
-    lines = [f"# Kalenterin automaattipäivitys {today.isoformat()}", "",
+    lines = [f"# Kalenterin automaattipäivitys {today.isoformat()}", ""]
+    if failure_text:
+        lines += [f"❌ **{'Ajo epäonnistui' if run_failed else 'Ajo onnistui vain osittain'}.** {failure_text}", ""]
+    lines += [
              f"**{len(rem)}** poistettu · **{len(add)}** lisätty · **{len(upd)}** korjattu · "
              f"**{len(unc)}** epävarmaa · **{len(need)}** tarvitsee sinua", "",
              f"Käsitellyt lähteet: {len(worklist) - len(unprocessed)}/{len(worklist)} muuttunutta. "
@@ -183,6 +208,11 @@ def main():
     report_file.parent.mkdir(parents=True, exist_ok=True)
     report_file.write_text(body, encoding="utf-8")
     (CACHE / "issue_body.md").write_text(body, encoding="utf-8")
+    # Työnkulku lukee tiedoston: otsikko kertoo virheestä ja ajo merkitään lopuksi epäonnistuneeksi.
+    marker = CACHE / "claude_failed.txt"
+    marker.unlink(missing_ok=True)
+    if run_failed:
+        marker.write_text(failure_text + "\n", encoding="utf-8")
     print(body)
 
 
