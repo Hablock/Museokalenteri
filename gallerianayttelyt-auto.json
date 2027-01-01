@@ -189,33 +189,6 @@
     "Image": "https://anhava.com/wp-content/themes/anhava/img/logo.png"
   },
   {
-    "gallery": "Galleria ARS Longa",
-    "title": "Joulusalonki",
-    "start": "2026-11-27",
-    "end": "2026-12-31",
-    "description": "ARS Longan Joulusalonki kokoaa yhteen valittuja teoksia useilta taiteilijoilta. Avajaiset torstaina 26.11.2026.",
-    "Link": "https://www.arslonga.fi/items",
-    "Image": ""
-  },
-  {
-    "gallery": "Galleria Arthur",
-    "title": "Ritva Määttänen-Valkama: Pieniä variaatioita elämästä",
-    "start": "2026-12-01",
-    "end": "2026-12-30",
-    "description": "Ritva Määttänen-Valkaman näyttely Pieniä variaatioita elämästä.",
-    "Link": "https://www.helsingintaiteilijaseura.fi/nayttelytoiminta/",
-    "Image": "https://www.helsingintaiteilijaseura.fi/sites/default/files/styles/wider_liftup/public/exhibition/2026-11/M%C3%A4%C3%A4tt%C3%A4nen-Valkama_Amica%20Italiana.jpeg?itok=nSshwJLu"
-  },
-  {
-    "gallery": "Galleria Arthur",
-    "title": "Päivi Kukkasniemi: Surullista joulua!",
-    "start": "2026-12-01",
-    "end": "2026-12-30",
-    "description": "Päivi Kukkasniemen näyttely Surullista joulua!",
-    "Link": "https://www.helsingintaiteilijaseura.fi/nayttelytoiminta/",
-    "Image": "https://www.helsingintaiteilijaseura.fi/sites/default/files/styles/wider_liftup/public/exhibition/2026-11/Kukkasniemi_Ikuisuuteen.jpg?itok=KKGGW1fv"
-  },
-  {
     "gallery": "Galleria Arthur",
     "title": "Aleksi Matikainen: Maalauksia",
     "start": "2027-01-05",
@@ -237,9 +210,9 @@
     "gallery": "Galleria Bronda",
     "title": "Riikka Soininen",
     "start": "2026-12-02",
-    "end": "2026-12-31",
-    "description": "Riikka Soinisen näyttely.",
-    "Link": "http://www.bronda.fi/",
+    "end": "2027-01-10",
+    "description": "Riikka Soinisen maalauksia.",
+    "Link": "http://www.bronda.fi/nayttely/327",
     "Image": "http://www.bronda.fi/css/2012/img/gallera-bronda-logo.png"
   },
   {
@@ -276,6 +249,15 @@
     "end": "2027-05-02",
     "description": "Elina Ruohosen maalauksia.",
     "Link": "http://www.bronda.fi/nayttely/331",
+    "Image": "http://www.bronda.fi/css/2012/img/gallera-bronda-logo.png"
+  },
+  {
+    "gallery": "Galleria Bronda",
+    "title": "Kristina Isaksson",
+    "start": "2027-05-05",
+    "end": "2027-05-30",
+    "description": "Kristina Isakssonin näyttely.",
+    "Link": "http://www.bronda.fi/",
     "Image": "http://www.bronda.fi/css/2012/img/gallera-bronda-logo.png"
   },
   {
@@ -394,15 +376,6 @@
     "description": "Shia Conlonin ja Jonas Karénin yhteisnäyttely.",
     "Link": "https://forumbox.fi/exhibition/shia-conlon-jonas-karen/",
     "Image": "https://forumbox.fi/hallinta/wp-content/uploads/2026/11/pieni_History-26_S.Rowan_.Conlon.jpg"
-  },
-  {
-    "gallery": "G12 Helsinki",
-    "title": "Mikko Hallikainen",
-    "start": "2026-12-10",
-    "end": "2026-12-31",
-    "description": "Mikko Hallikaisen maalauksia.",
-    "Link": "https://www.galleria12.fi/nayttely/hallikainen-mikko-maalauksia/",
-    "Image": "https://www.galleria12.fi/app/themes/g12-theme/resources/assets/images/logo.jpg"
   },
   {
     "gallery": "G12 Helsinki",
@@ -1168,5 +1141,23 @@
     "description": "Erwin Laihon näyttely Zetterberg Galleriassa. Näyttelyyn liittyy Niilo Rantalan ja taiteilijan välinen keskustelu esipuheena.",
     "Link": "https://zetterberggallery.com/autumn-2026/",
     "Image": "https://zetterberggallery.com/wp2020/wp-content/uploads/2026/10/Nayttokuva-2026-11-03-kello-17.19.17-e1793719254954.png"
+  },
+  {
+    "gallery": "Yö Galleria",
+    "title": "Tanja Nyo: Viides Persoona",
+    "start": "2027-01-08",
+    "end": "2027-01-24",
+    "description": "Tanja Nyon yhden taiteilijan ryhmänäyttely, jonka maalaukset syntyvät taiteilijan eri persoonien kautta.",
+    "Link": "https://yory.fi/tanja-nyo-viides-persoona",
+    "Image": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/vogyuI60Y7t9LkfJ/yo-galleria-26-viides-persoona_ig-PCsCz98HS5slZwDx.jpg"
+  },
+  {
+    "gallery": "Yö Galleria",
+    "title": "Jussa Pennanen: Elämysten kirpputori",
+    "start": "2027-01-08",
+    "end": "2027-01-24",
+    "description": "Jussa Pennasen maalauksia ja piirustuksia, jotka käsittelevät tavaran ja tunteiden kerääntymistä kirpputorin hengessä.",
+    "Link": "https://yory.fi/jussa-pennanen-elamysten-kirpputori",
+    "Image": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/vogyuI60Y7t9LkfJ/yo-galleria-26-elamysten-kirpputori_ig-9B2OhObP7Rk0zANE.jpg"
   }
 ]

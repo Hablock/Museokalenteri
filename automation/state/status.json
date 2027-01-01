@@ -4,25 +4,25 @@
     "sources": [
       "AD-museo"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
-    "hash": "f26c71775e04b541d979bb0867e7507a4b8f31c1",
-    "processed_hash": "f26c71775e04b541d979bb0867e7507a4b8f31c1",
-    "last_processed": "2026-12-29"
+    "last_ok": "2027-01-01",
+    "hash": "8fb987975816427a1f57032a6cc3c7c8c951c8be",
+    "processed_hash": "8fb987975816427a1f57032a6cc3c7c8c951c8be",
+    "last_processed": "2027-01-01"
   },
   "https://amosrex.fi/nayttelyt/": {
     "consecutive_failures": 0,
     "sources": [
       "Amos Rex"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
+    "last_ok": "2027-01-01",
     "hash": "419cdbaa16078c3ffcccd945e12b0fb0701b214b",
     "processed_hash": "419cdbaa16078c3ffcccd945e12b0fb0701b214b",
     "last_processed": "2026-12-29"
@@ -32,11 +32,11 @@
     "sources": [
       "Amos Rex"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
+    "last_ok": "2027-01-01",
     "hash": "322b4244736e8e9f396277ab3fe554ed5c3de3a4",
     "processed_hash": "322b4244736e8e9f396277ab3fe554ed5c3de3a4",
     "last_processed": "2026-12-29"
@@ -46,95 +46,95 @@
     "sources": [
       "Ateneum"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
-    "hash": "abfcdfd8cb57ea55d3e623e221d9b894c8689e1e",
-    "processed_hash": "abfcdfd8cb57ea55d3e623e221d9b894c8689e1e",
-    "last_processed": "2026-12-29"
+    "last_ok": "2027-01-01",
+    "hash": "425020f73f74caf1ef996fbfeb458e73313ac11d",
+    "processed_hash": "425020f73f74caf1ef996fbfeb458e73313ac11d",
+    "last_processed": "2027-01-01"
   },
   "https://ateneum.fi/nayttelyt/tulevat/": {
     "consecutive_failures": 0,
     "sources": [
       "Ateneum"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
-    "hash": "3286a826b45be8ecb3b04e66d402b12473655d74",
-    "processed_hash": "3286a826b45be8ecb3b04e66d402b12473655d74",
-    "last_processed": "2026-12-29"
+    "last_ok": "2027-01-01",
+    "hash": "5c1d100a622023cfbbaaee4566fb8c0c72c0f1ae",
+    "processed_hash": "5c1d100a622023cfbbaaee4566fb8c0c72c0f1ae",
+    "last_processed": "2027-01-01"
   },
   "https://www.didrichsenmuseum.fi/näyttelyt": {
     "consecutive_failures": 0,
     "sources": [
       "Didrichsenin taidemuseo"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
-    "hash": "f575d462e62ca4d7e0486b9feef8ea6a19b93263",
-    "processed_hash": "f575d462e62ca4d7e0486b9feef8ea6a19b93263",
-    "last_processed": "2026-12-29"
+    "last_ok": "2027-01-01",
+    "hash": "67089ea8d1143c68cc47bbfa3a259c02bf13c557",
+    "processed_hash": "67089ea8d1143c68cc47bbfa3a259c02bf13c557",
+    "last_processed": "2027-01-01"
   },
   "https://emmamuseum.fi/emman-nayttelyt/nyt/": {
     "consecutive_failures": 0,
     "sources": [
       "EMMA"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
-    "hash": "98d28eb69eeb682ab3872d08bca9196d70be620b",
-    "processed_hash": "98d28eb69eeb682ab3872d08bca9196d70be620b",
-    "last_processed": "2026-12-29"
+    "last_ok": "2027-01-01",
+    "hash": "d565212be348bec9d04e4ab5585555215bf47555",
+    "processed_hash": "d565212be348bec9d04e4ab5585555215bf47555",
+    "last_processed": "2027-01-01"
   },
   "https://emmamuseum.fi/emman-nayttelyt/tulevat/": {
     "consecutive_failures": 0,
     "sources": [
       "EMMA"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
-    "hash": "36b98f3b890d050bf713757ebdf50a5b3578c9cd",
-    "processed_hash": "36b98f3b890d050bf713757ebdf50a5b3578c9cd",
-    "last_processed": "2026-12-29"
+    "last_ok": "2027-01-01",
+    "hash": "cd1492789499b2947771f252392d9f3da86f54cb",
+    "processed_hash": "cd1492789499b2947771f252392d9f3da86f54cb",
+    "last_processed": "2027-01-01"
   },
   "https://hakasalmenhuvila.fi/nayttelyt/": {
     "consecutive_failures": 0,
     "sources": [
       "Hakasalmen huvila"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
-    "hash": "17b7c13d606fd05e70418166f9411070d0d3ed46",
-    "processed_hash": "17b7c13d606fd05e70418166f9411070d0d3ed46",
-    "last_processed": "2026-12-29"
+    "last_ok": "2027-01-01",
+    "hash": "cfa3a92e9f8967b89c08da8010a8f34b323f6f7b",
+    "processed_hash": "cfa3a92e9f8967b89c08da8010a8f34b323f6f7b",
+    "last_processed": "2027-01-01"
   },
   "https://www.hamhelsinki.fi/nayttelyt-nyt/": {
     "consecutive_failures": 0,
     "sources": [
       "HAM Helsingin taidemuseo"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
+    "last_ok": "2027-01-01",
     "hash": "cf85ad1ddaab52727290f9e5e5baf5195c2c3be5",
     "processed_hash": "cf85ad1ddaab52727290f9e5e5baf5195c2c3be5",
     "last_processed": "2026-12-29"
@@ -144,11 +144,11 @@
     "sources": [
       "HAM Helsingin taidemuseo"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
+    "last_ok": "2027-01-01",
     "hash": "6ee36e7ab82c970fa6fd5e99f5304d0700748f2b",
     "processed_hash": "6ee36e7ab82c970fa6fd5e99f5304d0700748f2b",
     "last_processed": "2026-12-29"
@@ -158,81 +158,81 @@
     "sources": [
       "Helsingin Taidehalli"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
-    "hash": "0e9cedd8a734282f9a418e9b30fe3ed0788d67f7",
-    "processed_hash": "0e9cedd8a734282f9a418e9b30fe3ed0788d67f7",
-    "last_processed": "2026-12-29"
+    "last_ok": "2027-01-01",
+    "hash": "ab7f26b10daf1d7af881d8b1c3b346029eea4911",
+    "processed_hash": "ab7f26b10daf1d7af881d8b1c3b346029eea4911",
+    "last_processed": "2027-01-01"
   },
   "https://kiasma.fi/nayttelyt/": {
     "consecutive_failures": 0,
     "sources": [
       "Kiasma"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
-    "hash": "9c4fc80dbda74238c937535e3790fad4b725c863",
-    "processed_hash": "9c4fc80dbda74238c937535e3790fad4b725c863",
-    "last_processed": "2026-12-29"
+    "last_ok": "2027-01-01",
+    "hash": "b55fbc48fb2df72e8f4f745ee729070d96a9f7fb",
+    "processed_hash": "b55fbc48fb2df72e8f4f745ee729070d96a9f7fb",
+    "last_processed": "2027-01-01"
   },
   "https://kiasma.fi/nayttelyt/tulevat/": {
     "consecutive_failures": 0,
     "sources": [
       "Kiasma"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
-    "hash": "86df36535ed35e87201b32eef05983c08009b112",
-    "processed_hash": "86df36535ed35e87201b32eef05983c08009b112",
-    "last_processed": "2026-12-29"
+    "last_ok": "2027-01-01",
+    "hash": "ab790515b378bd5ff2b18973bcee85de47eec88c",
+    "processed_hash": "ab790515b378bd5ff2b18973bcee85de47eec88c",
+    "last_processed": "2027-01-01"
   },
   "https://sinebrychoffintaidemuseo.fi/nayttelyt/": {
     "consecutive_failures": 0,
     "sources": [
       "Sinebrychoffin taidemuseo"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
-    "hash": "9b067d8ab66fe7b056308136d0332475ba6fd29f",
-    "processed_hash": "9b067d8ab66fe7b056308136d0332475ba6fd29f",
-    "last_processed": "2026-12-29"
+    "last_ok": "2027-01-01",
+    "hash": "2948a31cdb812a242db9ff7bee8001aac30a2ad2",
+    "processed_hash": "2948a31cdb812a242db9ff7bee8001aac30a2ad2",
+    "last_processed": "2027-01-01"
   },
   "https://sinebrychoffintaidemuseo.fi/nayttelyt/tulevat/": {
     "consecutive_failures": 0,
     "sources": [
       "Sinebrychoffin taidemuseo"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
-    "hash": "e2df7afdf8263854cfe68a506b30c46450c6a622",
-    "processed_hash": "e2df7afdf8263854cfe68a506b30c46450c6a622",
-    "last_processed": "2026-12-29"
+    "last_ok": "2027-01-01",
+    "hash": "be1ea305b64c5f343becd22051168b4b65647327",
+    "processed_hash": "be1ea305b64c5f343becd22051168b4b65647327",
+    "last_processed": "2027-01-01"
   },
   "https://www.valokuvataiteenmuseo.fi/fi/nayttelyt/nayttelyt-nyt": {
     "consecutive_failures": 0,
     "sources": [
       "Suomen valokuvataiteen museo"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
+    "last_ok": "2027-01-01",
     "hash": "3c84225e58d1daf05aeeb7e2a95c0c2fc6d2b6e6",
     "processed_hash": "3c84225e58d1daf05aeeb7e2a95c0c2fc6d2b6e6",
     "last_processed": "2026-12-29"
@@ -242,11 +242,11 @@
     "sources": [
       "Suomen valokuvataiteen museo"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
+    "last_ok": "2027-01-01",
     "hash": "7a1dc3a7daba60a9a268a483a6274c0cddf430e5",
     "processed_hash": "7a1dc3a7daba60a9a268a483a6274c0cddf430e5",
     "last_processed": "2026-12-29"
@@ -256,11 +256,11 @@
     "sources": [
       "Villa Gyllenberg"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
+    "last_ok": "2027-01-01",
     "hash": "535b34082925e142d856392351ab8e989ead5302",
     "processed_hash": "535b34082925e142d856392351ab8e989ead5302",
     "last_processed": "2026-12-29"
@@ -270,11 +270,11 @@
     "sources": [
       "Galleria 4-kuus"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
+    "last_ok": "2027-01-01",
     "hash": "e63eed2b647bd091ea99730052f002510dd48cd2",
     "processed_hash": "e63eed2b647bd091ea99730052f002510dd48cd2",
     "last_processed": "2026-12-29"
@@ -284,11 +284,11 @@
     "sources": [
       "Galleria A2"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
+    "last_ok": "2027-01-01",
     "hash": "42b891fe32fca9e0c7b47e38aae700ac7a593b33",
     "processed_hash": "42b891fe32fca9e0c7b47e38aae700ac7a593b33",
     "last_processed": "2026-12-29"
@@ -298,25 +298,25 @@
     "sources": [
       "AKVART Galleria"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
-    "hash": "146304dc230990fb0bce17c2ef7fc93647506a07",
-    "processed_hash": "146304dc230990fb0bce17c2ef7fc93647506a07",
-    "last_processed": "2026-12-29"
+    "last_ok": "2027-01-01",
+    "hash": "9516d8436a37805a8011099a9cfbef1bd5df40ad",
+    "processed_hash": "9516d8436a37805a8011099a9cfbef1bd5df40ad",
+    "last_processed": "2027-01-01"
   },
   "https://anhava.com/exhibitions/": {
     "consecutive_failures": 0,
     "sources": [
       "Galerie Anhava"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
+    "last_ok": "2027-01-01",
     "hash": "7199c7e7bf1958739fa6695c14052f44eb28d481",
     "processed_hash": "7199c7e7bf1958739fa6695c14052f44eb28d481",
     "last_processed": "2026-12-29"
@@ -326,11 +326,11 @@
     "sources": [
       "Galleria ARS Longa"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
+    "last_ok": "2027-01-01",
     "hash": "7e56eaaa6d8747d688d7501748106337372ca386",
     "processed_hash": "7e56eaaa6d8747d688d7501748106337372ca386",
     "last_processed": "2026-12-29"
@@ -353,39 +353,39 @@
       "HAA Galleria",
       "Malmitalon galleria"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
-    "hash": "a8b800e21c9735037a8110e54d1d1a60aea2fce5",
-    "processed_hash": "a8b800e21c9735037a8110e54d1d1a60aea2fce5",
-    "last_processed": "2026-12-29"
+    "last_ok": "2027-01-01",
+    "hash": "abf52ce5dd1078f2b129d75f5ad007f905c924aa",
+    "processed_hash": "abf52ce5dd1078f2b129d75f5ad007f905c924aa",
+    "last_processed": "2027-01-01"
   },
   "https://www.bronda.fi/": {
     "consecutive_failures": 0,
     "sources": [
       "Galleria Bronda"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
-    "hash": "3faf893580c3e851afbaa5200977bef32f8d61e3",
-    "processed_hash": "3faf893580c3e851afbaa5200977bef32f8d61e3",
-    "last_processed": "2026-12-29"
+    "last_ok": "2027-01-01",
+    "hash": "d94a27a366b81fff6bb76e58ac023d869f11791a",
+    "processed_hash": "d94a27a366b81fff6bb76e58ac023d869f11791a",
+    "last_processed": "2027-01-01"
   },
   "http://www.galleriacontempo.fi/": {
     "consecutive_failures": 0,
     "sources": [
       "Galleria Contempo"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
+    "last_ok": "2027-01-01",
     "hash": "b0bc594d64b5a951856fec5f679d207af72deeed",
     "processed_hash": "b0bc594d64b5a951856fec5f679d207af72deeed",
     "last_processed": "2026-12-29"
@@ -395,11 +395,11 @@
     "sources": [
       "Galleria Duetto"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
+    "last_ok": "2027-01-01",
     "hash": "ad5b2634d03825fddf4ef95516adbbb40de533b4",
     "processed_hash": "ad5b2634d03825fddf4ef95516adbbb40de533b4",
     "last_processed": "2026-12-29"
@@ -409,11 +409,11 @@
     "sources": [
       "Galleria Fogga"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
+    "last_ok": "2027-01-01",
     "hash": "62bffe5254f293930b6a0f06d9e6b4c58016b962",
     "processed_hash": "62bffe5254f293930b6a0f06d9e6b4c58016b962",
     "last_processed": "2026-12-29"
@@ -423,53 +423,53 @@
     "sources": [
       "Galerie Forsblom"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
-    "hash": "a16ecb80fc7ef6ebfa886874c89aeb96a1da0aed",
-    "processed_hash": "a16ecb80fc7ef6ebfa886874c89aeb96a1da0aed",
-    "last_processed": "2026-12-29"
+    "last_ok": "2027-01-01",
+    "hash": "fb3052d614dc0b783b0cc88dc981124009f83335",
+    "processed_hash": "fb3052d614dc0b783b0cc88dc981124009f83335",
+    "last_processed": "2027-01-01"
   },
   "https://forumbox.fi/": {
     "consecutive_failures": 0,
     "sources": [
       "Forum Box"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
-    "hash": "78e7a4232ab63208d6408fb878e75b0bd35c6105",
-    "processed_hash": "78e7a4232ab63208d6408fb878e75b0bd35c6105",
-    "last_processed": "2026-12-29"
+    "last_ok": "2027-01-01",
+    "hash": "8d6c492ec93449bdd3fb9ca93ac7bd47d70d3792",
+    "processed_hash": "8d6c492ec93449bdd3fb9ca93ac7bd47d70d3792",
+    "last_processed": "2027-01-01"
   },
   "https://www.galleria12.fi/nayttelyt/": {
     "consecutive_failures": 0,
     "sources": [
       "G12 Helsinki"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
-    "hash": "2391c04d0b33e58c894bef0ce71498a06b5cb2cc",
-    "processed_hash": "2391c04d0b33e58c894bef0ce71498a06b5cb2cc",
-    "last_processed": "2026-12-29"
+    "last_ok": "2027-01-01",
+    "hash": "455544ef92f389984d7b709539a0ce273e68ac62",
+    "processed_hash": "455544ef92f389984d7b709539a0ce273e68ac62",
+    "last_processed": "2027-01-01"
   },
   "https://galleryhalmetoja.com/exhibitions/": {
     "consecutive_failures": 0,
     "sources": [
       "Gallery Halmetoja"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
+    "last_ok": "2027-01-01",
     "hash": "97b5bed1ae731cda34e89b04f7f444d05852b682",
     "processed_hash": "97b5bed1ae731cda34e89b04f7f444d05852b682",
     "last_processed": "2026-12-29"
@@ -479,11 +479,11 @@
     "sources": [
       "Galleria Heino"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "playwright",
     "error": "",
-    "last_ok": "2026-12-29",
+    "last_ok": "2027-01-01",
     "hash": "f5cd4111d805b9331c9a2dee47b1f99af740f08a",
     "processed_hash": "f5cd4111d805b9331c9a2dee47b1f99af740f08a",
     "last_processed": "2026-12-29"
@@ -493,11 +493,11 @@
     "sources": [
       "Galleria Heino"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "playwright",
     "error": "",
-    "last_ok": "2026-12-29",
+    "last_ok": "2027-01-01",
     "hash": "9fb949857ace584635a8fa6fb36eaa8d0440d2f8",
     "processed_hash": "9fb949857ace584635a8fa6fb36eaa8d0440d2f8",
     "last_processed": "2026-12-29"
@@ -507,11 +507,11 @@
     "sources": [
       "Helsinki Contemporary"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
+    "last_ok": "2027-01-01",
     "hash": "5f12addcac15d67a468f9be963c33a242a277e9d",
     "processed_hash": "5f12addcac15d67a468f9be963c33a242a277e9d",
     "last_processed": "2026-12-29"
@@ -521,11 +521,11 @@
     "sources": [
       "Helsinki Contemporary"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
+    "last_ok": "2027-01-01",
     "hash": "5f12addcac15d67a468f9be963c33a242a277e9d",
     "processed_hash": "5f12addcac15d67a468f9be963c33a242a277e9d",
     "last_processed": "2026-12-29"
@@ -535,11 +535,11 @@
     "sources": [
       "Valokuvagalleria Hippolyte"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
+    "last_ok": "2027-01-01",
     "hash": "15ee098000602b75b8879c1ae4cbba563899bd8c",
     "processed_hash": "15ee098000602b75b8879c1ae4cbba563899bd8c",
     "last_processed": "2026-12-29"
@@ -549,11 +549,11 @@
     "sources": [
       "Galleria Huuto"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
+    "last_ok": "2027-01-01",
     "hash": "46cc61d13b0d6d7b3c868006e63c63aa53756d29",
     "processed_hash": "46cc61d13b0d6d7b3c868006e63c63aa53756d29",
     "last_processed": "2026-12-29"
@@ -563,11 +563,11 @@
     "sources": [
       "Galleria Huuto"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
+    "last_ok": "2027-01-01",
     "hash": "9f1a932c952b29420f172fce701dce49d4527758",
     "processed_hash": "9f1a932c952b29420f172fce701dce49d4527758",
     "last_processed": "2026-12-29"
@@ -591,11 +591,11 @@
     "sources": [
       "Kohta"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
+    "last_ok": "2027-01-01",
     "hash": "39f924d4a2fc815fdba919a9e6ef25b47eca5785",
     "processed_hash": "39f924d4a2fc815fdba919a9e6ef25b47eca5785",
     "last_processed": "2026-12-29"
@@ -605,11 +605,11 @@
     "sources": [
       "Kuva/Tila"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
+    "last_ok": "2027-01-01",
     "hash": "a1c50e069dc0b2bdb36d4b87ab3ece0d87c37540",
     "processed_hash": "a1c50e069dc0b2bdb36d4b87ab3ece0d87c37540",
     "last_processed": "2026-12-29"
@@ -619,11 +619,11 @@
     "sources": [
       "Galleria Kuvitus"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
+    "last_ok": "2027-01-01",
     "hash": "453d3bf711bd949cad1b82b053f805b1d7d600fd",
     "processed_hash": "453d3bf711bd949cad1b82b053f805b1d7d600fd",
     "last_processed": "2026-12-29"
@@ -633,11 +633,11 @@
     "sources": [
       "Laterna Magica"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
+    "last_ok": "2027-01-01",
     "hash": "d4c355a144a8323763bf43781a18c534a94a42ba",
     "processed_hash": "d4c355a144a8323763bf43781a18c534a94a42ba",
     "last_processed": "2026-12-29"
@@ -647,11 +647,11 @@
     "sources": [
       "LOKAL"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
+    "last_ok": "2027-01-01",
     "hash": "06c98f249fd0d7300ab28590304b474b37a21300",
     "processed_hash": "06c98f249fd0d7300ab28590304b474b37a21300",
     "last_processed": "2026-12-29"
@@ -661,11 +661,11 @@
     "sources": [
       "MUU Helsinki nykytaidekeskus"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "playwright",
     "error": "",
-    "last_ok": "2026-12-29",
+    "last_ok": "2027-01-01",
     "hash": "2c287cd1cbb86a3ec8cd61ab414195118688bcb1",
     "processed_hash": "2c287cd1cbb86a3ec8cd61ab414195118688bcb1",
     "last_processed": "2026-12-29"
@@ -685,11 +685,11 @@
     "sources": [
       "OHO Galleria"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
+    "last_ok": "2027-01-01",
     "hash": "07ea18e51e5ab28438d7decb979d100f3e1c175f",
     "processed_hash": "07ea18e51e5ab28438d7decb979d100f3e1c175f",
     "last_processed": "2026-12-29"
@@ -699,31 +699,31 @@
     "sources": [
       "Oksasenkatu 11 -galleria"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "playwright",
     "error": "",
-    "last_ok": "2026-12-29",
+    "last_ok": "2027-01-01",
     "hash": "8b80444bf1996ede729c5fd37bc619b0f0807ac0",
     "processed_hash": "8b80444bf1996ede729c5fd37bc619b0f0807ac0",
     "last_processed": "2026-12-29"
   },
   "https://galleria.pirkkoliisatopelius.com/nayttelyt/": {
-    "consecutive_failures": 7,
+    "consecutive_failures": 8,
     "sources": [
       "Galleria Pirkko-Liisa Topelius"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 0,
     "method": "",
     "error": "playwright: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://galleria.pirkkoliisatopelius.com/nayttelyt/\", waiting until \"domcontentloaded\"\n"
   },
   "https://galleria.pirkkoliisatopelius.com/tulevat-nayttelyt/": {
-    "consecutive_failures": 7,
+    "consecutive_failures": 8,
     "sources": [
       "Galleria Pirkko-Liisa Topelius"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 0,
     "method": "",
     "error": "playwright: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://galleria.pirkkoliisatopelius.com/tulevat-nayttelyt/\", waiting until \"domcontentloaded\"\n"
@@ -747,11 +747,11 @@
     "sources": [
       "Galleria Sculptor"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
+    "last_ok": "2027-01-01",
     "hash": "c786c14b99a742f64b9c8d728a3163bdb4e91130",
     "processed_hash": "c786c14b99a742f64b9c8d728a3163bdb4e91130",
     "last_processed": "2026-12-29"
@@ -761,39 +761,39 @@
     "sources": [
       "Taidesalonki Piirto"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
-    "hash": "e2b0207ffe0cd116889aa2a9af9f5ccbc74d5534",
-    "processed_hash": "e2b0207ffe0cd116889aa2a9af9f5ccbc74d5534",
-    "last_processed": "2026-12-29"
+    "last_ok": "2027-01-01",
+    "hash": "a53127acbac149d3b7efdc4600b5efcf13337b35",
+    "processed_hash": "a53127acbac149d3b7efdc4600b5efcf13337b35",
+    "last_processed": "2027-01-01"
   },
   "https://www.piirto.com/fi/tulevat-nayttelyt/": {
     "consecutive_failures": 0,
     "sources": [
       "Taidesalonki Piirto"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
+    "last_ok": "2027-01-01",
     "hash": "62ef0a2876df06cf550b1b1c3e022a90c8f08053",
     "processed_hash": "62ef0a2876df06cf550b1b1c3e022a90c8f08053",
-    "last_processed": "2026-12-29"
+    "last_processed": "2027-01-01"
   },
   "https://painters.fi/tmgalleria/": {
     "consecutive_failures": 0,
     "sources": [
       "tm•galleria"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
+    "last_ok": "2027-01-01",
     "hash": "aa076f5a0c142d1b78ac99ee75119b3bd12dc9dd",
     "processed_hash": "aa076f5a0c142d1b78ac99ee75119b3bd12dc9dd",
     "last_processed": "2026-12-29"
@@ -803,25 +803,25 @@
     "sources": [
       "Yö Galleria"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
-    "hash": "2743acc7b2d23da827372a8565e382796e41f3b2",
-    "processed_hash": "2743acc7b2d23da827372a8565e382796e41f3b2",
-    "last_processed": "2026-12-29"
+    "last_ok": "2027-01-01",
+    "hash": "a91e16841788a5248f094c45ee7507ad7a8a31fd",
+    "processed_hash": "a91e16841788a5248f094c45ee7507ad7a8a31fd",
+    "last_processed": "2027-01-01"
   },
   "https://zetterberggallery.com/category/exhibitions/current/": {
     "consecutive_failures": 0,
     "sources": [
       "Zetterberg Gallery"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
+    "last_ok": "2027-01-01",
     "hash": "14e151930fe632aef4cd5a411b0e936403049495",
     "processed_hash": "14e151930fe632aef4cd5a411b0e936403049495",
     "last_processed": "2026-12-29"
@@ -831,11 +831,11 @@
     "sources": [
       "Zetterberg Gallery"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
+    "last_ok": "2027-01-01",
     "hash": "3304edb487194f6821f3ae70bc4c0a8c7986a7c5",
     "processed_hash": "3304edb487194f6821f3ae70bc4c0a8c7986a7c5",
     "last_processed": "2026-12-29"
@@ -845,11 +845,11 @@
     "sources": [
       "Myymälä2"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "playwright",
     "error": "",
-    "last_ok": "2026-12-29",
+    "last_ok": "2027-01-01",
     "hash": "37b22472317dccc8be6ec3fca18c1249ccb020c6",
     "processed_hash": "37b22472317dccc8be6ec3fca18c1249ccb020c6",
     "last_processed": "2026-12-29"
@@ -859,11 +859,11 @@
     "sources": [
       "Kamera-galleria"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "requests",
     "error": "",
-    "last_ok": "2026-12-29",
+    "last_ok": "2027-01-01",
     "hash": "a6b48af03b0307ff0d71abd9d691489bc0f9bed9",
     "processed_hash": "a6b48af03b0307ff0d71abd9d691489bc0f9bed9",
     "last_processed": "2026-12-29"
@@ -873,11 +873,11 @@
     "sources": [
       "Myymälä2"
     ],
-    "last_checked": "2026-12-29",
+    "last_checked": "2027-01-01",
     "status": 200,
     "method": "playwright",
     "error": "",
-    "last_ok": "2026-12-29",
+    "last_ok": "2027-01-01",
     "hash": "f5133e25d2ab4f1a767152a1060212f4d5108348",
     "processed_hash": "f5133e25d2ab4f1a767152a1060212f4d5108348",
     "last_processed": "2026-12-29"
