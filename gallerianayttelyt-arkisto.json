@@ -1,5 +1,41 @@
 [
   {
+    "gallery": "G12 Helsinki",
+    "title": "Mikko Hallikainen",
+    "start": "2026-12-10",
+    "end": "2026-12-31",
+    "description": "Mikko Hallikaisen maalauksia.",
+    "Link": "https://www.galleria12.fi/nayttely/hallikainen-mikko-maalauksia/",
+    "Image": "https://www.galleria12.fi/app/themes/g12-theme/resources/assets/images/logo.jpg"
+  },
+  {
+    "gallery": "Galleria ARS Longa",
+    "title": "Joulusalonki",
+    "start": "2026-11-27",
+    "end": "2026-12-31",
+    "description": "ARS Longan Joulusalonki kokoaa yhteen valittuja teoksia useilta taiteilijoilta. Avajaiset torstaina 26.11.2026.",
+    "Link": "https://www.arslonga.fi/items",
+    "Image": ""
+  },
+  {
+    "gallery": "Galleria Arthur",
+    "title": "Ritva Määttänen-Valkama: Pieniä variaatioita elämästä",
+    "start": "2026-12-01",
+    "end": "2026-12-30",
+    "description": "Ritva Määttänen-Valkaman näyttely Pieniä variaatioita elämästä.",
+    "Link": "https://www.helsingintaiteilijaseura.fi/nayttelytoiminta/",
+    "Image": "https://www.helsingintaiteilijaseura.fi/sites/default/files/styles/wider_liftup/public/exhibition/2026-11/M%C3%A4%C3%A4tt%C3%A4nen-Valkama_Amica%20Italiana.jpeg?itok=nSshwJLu"
+  },
+  {
+    "gallery": "Galleria Arthur",
+    "title": "Päivi Kukkasniemi: Surullista joulua!",
+    "start": "2026-12-01",
+    "end": "2026-12-30",
+    "description": "Päivi Kukkasniemen näyttely Surullista joulua!",
+    "Link": "https://www.helsingintaiteilijaseura.fi/nayttelytoiminta/",
+    "Image": "https://www.helsingintaiteilijaseura.fi/sites/default/files/styles/wider_liftup/public/exhibition/2026-11/Kukkasniemi_Ikuisuuteen.jpg?itok=KKGGW1fv"
+  },
+  {
     "gallery": "LOKAL",
     "title": "Matti Pikkujämsä & Jenni Rope: Red Things",
     "start": "2026-12-04",
